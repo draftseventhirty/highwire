@@ -4,6 +4,8 @@ a minimal internet radio player for the desktop. it renders a native GPUI window
 
 ![No Electron](https://img.shields.io/badge/no-electron-red?style=flat&logo=electron&logoColor=%23FFFFFF)
 
+download for [windows](https://nightly.link/draftseventhirty/highwire/workflows/build/main/highwire-windows-latest.zip) | [linux](https://nightly.link/draftseventhirty/highwire/workflows/build/main/highwire-ubuntu-latest.zip) | [macOS](https://nightly.link/draftseventhirty/highwire/workflows/build/main/highwire-macos-latest.zip) (apple silicon)
+
 ## requirements
 
 - [bun](https://bun.sh) (canary is used in CI for the experimental `--trim`/`--aot` compile options)
