@@ -18,13 +18,14 @@ jobs:
         with:
           bun-version: canary
 
-      - run: bun --revision # logs exactly which canary was used
-
+      - run: bun --revision
       - run: bun install
-
-      - run: bun run build --trim --aot
+      - run: bun run build --trim --aot --archive
 
       - uses: actions/upload-artifact@v4
         with:
           name: highwire-${{ matrix.os }}
-          path: dist/
+          path: |
+            dist/*.zip
+            dist/*.json
+          retention-days: 90
