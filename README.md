@@ -9,7 +9,7 @@ download for [windows](https://nightly.link/draftseventhirty/highwire/workflows/
 ## requirements
 
 - [bun](https://bun.sh) (canary is used in CI for the experimental `--trim`/`--aot` compile options)
-- [`mpv`](https://mpv.io/) on `PATH`
+- [mpv](https://mpv.io/) on `PATH`
 
 ## getting started
 
