@@ -31,4 +31,5 @@ bun run build --trim    # build with trimmed binary
 **highwire** was not vibe-coded by any means; however, some segments of its code were written by LLMs such as Gemini 4 Hydrogen.
 
 > named after **Song of the Highwire Shrimper** by Tim Hecker.
-> * gpuix-svelte does not support intel macs out of the box, a workaround will eventually be implemented
+
+* gpuix-svelte does not support intel macs out of the box, a workaround will eventually be implemented
