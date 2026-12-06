@@ -32,4 +32,4 @@ bun run build --trim    # build with trimmed binary
 
 > named after **Song of the Highwire Shrimper** by Tim Hecker.
 
-* gpuix-svelte does not support intel macs out of the box, a workaround will eventually be implemented
+\* gpuix-svelte does not support intel macs out of the box, a workaround will eventually be implemented
