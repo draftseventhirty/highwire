@@ -1,6 +1,6 @@
 # highwire
 
-a minimal internet radio player for the desktop. it renders a native GPUI window with Svelte through [**gpuix-svelte**](https://www.npmjs.com/package/gpuix-svelte) and plays audio with **mpv** over JSON IPC.
+a minimal internet radio player for the desktop. it renders a native GPUI window with Svelte through [**gpuix-svelte**](https://www.npmjs.com/package/gpuix-svelte) and plays audio with **mpv** over JSON IPC. uses ~325MB of RAM while streaming.
 
 ![No Electron](https://img.shields.io/badge/no-electron-red?style=flat&logo=electron&logoColor=%23FFFFFF)
 
